@@ -46,7 +46,7 @@ h2{font-size:32px;margin-bottom:14px}
 footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{color:var(--muted);margin-left:18px}
-.legal{padding:64px 0 80px;max-width:760px}
+.legal{padding-top:64px;padding-bottom:80px;max-width:760px}
 .legal h1{font-size:40px;margin-bottom:8px}
 .legal h2{font-size:22px;margin:36px 0 8px}
 .legal p,.legal li{color:#2c3640}
